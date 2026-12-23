@@ -25,7 +25,7 @@ decoder. Full figure: `results/summary_logical_error_rates.png`.
 | [[4,2,2]] detection code (post-selected) | 1.2e-05 | 1.2e-03 | 2.0 | – |
 
 A slope of 2 on a log-log plot means a distance-3 code needs two faults to fail. A slope of 1 means a distance-2 code cannot correct all single errors.
---->
+
 
 ## Repository layout
 
@@ -102,3 +102,5 @@ from-scratch MWPM, the Stim circuits and the entropy calculations come from the 
 the 4-, 5-, 7-qubit and [[5,1,2]] codes, the summary figure, the d = 3, 5, 7 Stim threshold sweep and the tests were
 added while reorganizing the repository. One typo in the from-scratch decoder's X-stabilizer list was fixed
 (`[7, 9, 10]` → `[7, 9, 12]`).
+
+--->
