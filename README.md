@@ -5,7 +5,9 @@ decoding with **Stim** and **PyMatching**. For every code the repo contains a un
 encoded state, a table of single-qubit-error syndromes, and a logical-error-rate analysis with a plot.
 
 The work grew out of an ICTP Physics Without Frontiers internship on quantum error correction and decoding. 
+
 **Author:** Shanto Chakroborty. 
+
 **Mentor:** Dr. Talal Ahmed Chowdhury.
 
 <!--
