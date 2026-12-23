@@ -1,0 +1,10 @@
+qiskit>=2.0
+qiskit-aer>=0.17
+stim>=1.14
+pymatching>=2.2
+numpy
+scipy
+pandas
+matplotlib
+networkx
+pytest
