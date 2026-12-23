@@ -4,9 +4,11 @@ Small, self-contained implementations of standard quantum error-correcting codes
 decoding with **Stim** and **PyMatching**. For every code the repo contains a unitary encoder, a verification of the
 encoded state, a table of single-qubit-error syndromes, and a logical-error-rate analysis with a plot.
 
-Author: Shanto Chakroborty. The work grew out of an ICTP Physics Without Frontiers internship on quantum error
-correction and decoding. The mentor was Dr. Talal Ahmed Chowdhury.
+The work grew out of an ICTP Physics Without Frontiers internship on quantum error correction and decoding. 
+**Author:** Shanto Chakroborty. 
+**Mentor:** Dr. Talal Ahmed Chowdhury.
 
+<!--
 ## Results at a glance
 
 Exact logical error probability, independent X and Z noise with probability `p` per qubit, optimal (maximum-likelihood)
@@ -22,8 +24,8 @@ decoder. Full figure: `results/summary_logical_error_rates.png`.
 | [[5,1,2]] surface (detection, post-selected) | 4.0e-06 | – | 2.0 | – |
 | [[4,2,2]] detection code (post-selected) | 1.2e-05 | 1.2e-03 | 2.0 | – |
 
-A slope of 2 on a log-log plot means a distance-3 code needs two faults to fail. A slope of 1 means a distance-2 code
-cannot correct all single errors.
+A slope of 2 on a log-log plot means a distance-3 code needs two faults to fail. A slope of 1 means a distance-2 code cannot correct all single errors.
+--->
 
 ## Repository layout
 
